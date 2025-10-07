@@ -1,0 +1,9 @@
+name: office-sim
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pygame
+  - pip
+  - pip:
+      - pytmx

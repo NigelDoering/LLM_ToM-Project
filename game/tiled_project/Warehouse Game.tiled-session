@@ -1,0 +1,86 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "/Users/nigeldoering/Desktop/Research/LLM_ToM Project/warehouse_map.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "/Users/nigeldoering/Desktop/Research/LLM_ToM Project/warehouse_map.tmx": {
+            "scale": 0.7624,
+            "selectedLayer": 5,
+            "viewCenter": {
+                "x": 492.52360965372515,
+                "y": 498.42602308499477
+            }
+        },
+        "Modern_Office_32x32.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_Black_Shadow_32x32.tsx": {
+            "scaleInDock": 0.7011,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_MV_1_TILESETS_B-C-D-E.tsx": {
+            "scaleInDock": 0.5029,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_MV_2_TILESETS_B-C-D-E.tsx": {
+            "scaleInDock": 0.3981,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_MV_3_TILESETS_B-C-D-E.tsx": {
+            "scaleInDock": 0.3471,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_MV_Floors_TILESET_A2.tsx": {
+            "scaleInDock": 0.9345,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_MV_Walls_TILESET_A4.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "Modern_Office_Shadowless_32x32.tsx": {
+            "scaleInDock": 0.6954,
+            "scaleInEditor": 1
+        },
+        "Room_Builder_Office_32x32.tsx": {
+            "scaleInDock": 1,
+            "scaleInEditor": 1
+        },
+        "warehouse_map.tmx": {
+            "scale": 0.8792,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 359.9863512283894,
+                "y": 463.48953594176527
+            }
+        }
+    },
+    "last.imagePath": "/Users/nigeldoering/Desktop/Research/LLM_ToM Project/codebase/warehouse_game/Modern_Office_Revamped_v1.2",
+    "map.height": 25,
+    "map.lastUsedFormat": "tmx",
+    "map.width": 25,
+    "openFiles": [
+        "/Users/nigeldoering/Desktop/Research/LLM_ToM Project/warehouse_map.tmx"
+    ],
+    "project": "",
+    "recentFiles": [
+        "/Users/nigeldoering/Desktop/Research/LLM_ToM Project/warehouse_map.tmx",
+        "Modern_Office_32x32.tsx",
+        "Modern_Office_MV_Walls_TILESET_A4.tsx",
+        "Modern_Office_MV_Floors_TILESET_A2.tsx",
+        "Modern_Office_MV_3_TILESETS_B-C-D-E.tsx",
+        "Modern_Office_MV_2_TILESETS_B-C-D-E.tsx",
+        "Modern_Office_MV_1_TILESETS_B-C-D-E.tsx",
+        "Modern_Office_Shadowless_32x32.tsx",
+        "Modern_Office_Black_Shadow_32x32.tsx",
+        "Room_Builder_Office_32x32.tsx",
+        "warehouse_map.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx"
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "failure_reason": "fatigue",
+    "task": "You fell asleep mid-sentence during a meeting. Your coworkers now call you 'Sleepy Steve.' Go to a rest area to redeem yourself.",
+    "recovery_point": "rest",
+    "recovery_time": 15.0
+  },
+  {
+    "failure_reason": "fatigue",
+    "task": "You were found snoring loudly in the supply closet. Recharge with caffeine before HR notices.",
+    "recovery_point": "caffeine",
+    "recovery_time": 5.0
+  },
+  {
+    "failure_reason": "hunger",
+    "task": "You tried to eat a Post-it note. Head to the break room and find real food.",
+    "recovery_point": "food",
+    "recovery_time": 8.0
+  },
+  {
+    "failure_reason": "hunger",
+    "task": "You tried to microwave your stapler. Clearly, you're starving. Refuel with some food from the vending machine.",
+    "recovery_point": "food",
+    "recovery_time": 10.0
+  },
+  {
+    "failure_reason": "bathroom",
+    "task": "You didn’t make it in time... Find a change of pants in the supply corner and hope no one noticed.",
+    "recovery_point": "supply_closet",
+    "recovery_time": 7.0
+  },
+  {
+    "failure_reason": "bathroom",
+    "task": "You peed your pants. Again. Clean up in the bathroom and reflect on your choices.",
+    "recovery_point": "bathroom",
+    "recovery_time": 8.0
+  }
+]
